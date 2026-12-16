@@ -1,0 +1,42 @@
+{
+  "name": "f1-udp-reader",
+  "version": "0.1.0",
+  "description": "Typed reader for the F1 game's UDP telemetry (2026 packet format) in TypeScript, with no dependencies.",
+  "license": "MIT",
+  "author": "Mathias Retteras",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "f1",
+    "telemetry",
+    "udp",
+    "sim-racing",
+    "typescript",
+    "parser"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "example": "tsx examples/live.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^5.1.2"
+  }
+}
